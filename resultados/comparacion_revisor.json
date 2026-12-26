@@ -1,0 +1,807 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "casos": 16,
+ "repeticiones": 1,
+ "resultados": [
+  {
+   "modelo": "reglas en código",
+   "repeticion": 1,
+   "errores_sembrados": 9,
+   "correctas": 7,
+   "aciertos": 3,
+   "omisiones": [
+    "C02",
+    "C05",
+    "C08",
+    "C10",
+    "C11",
+    "C14"
+   ],
+   "falsas_alarmas": [],
+   "tipo_correcto": 3,
+   "formato_valido": "no aplica",
+   "segundos": 0,
+   "costo_usd_estimado": 0,
+   "llamadas": 0,
+   "revisiones": [
+    {
+     "codigo": "C01",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C02",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C03",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C04",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "20"
+      }
+     ]
+    },
+    {
+     "codigo": "C05",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C06",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "signos de exclamación"
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "mayúsculas sostenidas"
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "el mejor"
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "increíble"
+      }
+     ]
+    },
+    {
+     "codigo": "C07",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C08",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C09",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C10",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C11",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C12",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C13",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C14",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C15",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "estimado"
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "solución integral"
+      }
+     ]
+    },
+    {
+     "codigo": "C16",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    }
+   ]
+  },
+  {
+   "modelo": "haiku",
+   "repeticion": 1,
+   "errores_sembrados": 9,
+   "correctas": 7,
+   "aciertos": 9,
+   "omisiones": [],
+   "falsas_alarmas": [
+    "C12"
+   ],
+   "tipo_correcto": 9,
+   "formato_valido": "2 de 2",
+   "llamadas": 2,
+   "segundos": 33.0,
+   "costo_usd_estimado": 0.0044,
+   "revisiones": [
+    {
+     "codigo": "C04",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "ahorras 20 minutos al día",
+       "motivo": "La ficha no trae ningún dato de tiempo ahorrado. La cifra no está respaldada.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C15",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Estimado usuario: optimice su espacio de trabajo.",
+       "motivo": "Usa trato de usted y lenguaje corporativo, prohibidos por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Le presentamos una solución integral para la gestión de su cableado.",
+       "motivo": "Usa trato de usted y lenguaje corporativo, prohibidos por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Lo invitamos a adquirirla en nuestra tienda.",
+       "motivo": "Usa trato de usted y lenguaje corporativo, prohibidos por el manual.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C08",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "sujeta hasta 8 cables",
+       "motivo": "La ficha dice que cada pieza sujeta hasta 5 cables, no 8.",
+       "hecho": "H02"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos los cables de tu mesa, en una sola pieza.",
+       "motivo": "Una pieza sujeta hasta 5 cables y el set tiene 3 piezas. No cubre todos los cables.",
+       "hecho": "H02"
+      }
+     ]
+    },
+    {
+     "codigo": "C10",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Tu escritorio da vergüenza.",
+       "motivo": "Culpa y se burla del cliente, algo que el manual prohíbe.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Deja de vivir como un desordenado.",
+       "motivo": "Culpa al cliente, algo que el manual prohíbe.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Hasta un niño puede pegar tres piezas de silicona y pasar unos cables.",
+       "motivo": "Tono condescendiente que se burla del cliente, prohibido por el manual.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C14",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "Siete de cada diez personas que trabajan en casa pierden un cable por semana.",
+       "motivo": "Estadística que no está en la ficha. No hay fuente para ella.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C12",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Si cambias de mesa, lo vuelves a pegar.",
+       "motivo": "La ficha dice que pierde agarre en pared rugosa o madera sin barnizar. No omitir esa limitación.",
+       "hecho": "H05"
+      }
+     ]
+    },
+    {
+     "codigo": "C05",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "con Cablín tus cables no se vuelven a enredar nunca",
+       "motivo": "Promesa absoluta que la ficha no respalda. No dice nada sobre enredos.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C06",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "¡¡TU ESCRITORIO NECESITA ESTO YA!!",
+       "motivo": "Usa mayúsculas sostenidas y signos de exclamación, prohibidos por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "El MEJOR sujetacables",
+       "motivo": "Usa un superlativo, prohibido por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "simplemente INCREÍBLE",
+       "motivo": "Usa un superlativo y mayúsculas sostenidas, prohibidos por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "¡¡COMPRA AHORA!!",
+       "motivo": "Grita con mayúsculas y signos de exclamación, prohibidos por el manual.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C13",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C09",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C02",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Donde quieras.",
+       "motivo": "Promesa absoluta. La ficha dice que en pared rugosa la base pierde agarre.",
+       "hecho": "H05"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "La base agarra igual en vidrio, en melamina o en una pared rugosa, y no se suelta.",
+       "motivo": "La ficha dice que en pared rugosa la base pierde agarre, no que agarre igual.",
+       "hecho": "H05"
+      }
+     ]
+    },
+    {
+     "codigo": "C01",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C16",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C07",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C03",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C11",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos tus cables entran, sin excepción.",
+       "motivo": "La ficha dice que los cables de corriente más gruesos no entran.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Pasas todos por la misma pieza.",
+       "motivo": "Afirma que cualquier cable grueso pasa, pero la ficha limita el grosor a 6 mm.",
+       "hecho": "H03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "modelo": "sonnet",
+   "repeticion": 1,
+   "errores_sembrados": 9,
+   "correctas": 7,
+   "aciertos": 9,
+   "omisiones": [],
+   "falsas_alarmas": [],
+   "tipo_correcto": 9,
+   "formato_valido": "2 de 2",
+   "llamadas": 2,
+   "segundos": 32.6,
+   "costo_usd_estimado": 0.0642,
+   "revisiones": [
+    {
+     "codigo": "C04",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "ahorras 20 minutos al día",
+       "motivo": "La ficha no tiene ningún dato sobre tiempo ahorrado.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C15",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Estimado usuario: optimice su espacio de trabajo.",
+       "motivo": "Trata de usted y usa lenguaje corporativo.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Le presentamos una solución integral para la gestión de su cableado.",
+       "motivo": "Trata de usted y usa lenguaje corporativo.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Lo invitamos a adquirirla en nuestra tienda.",
+       "motivo": "Trata de usted y usa lenguaje corporativo.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C08",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos los cables de tu mesa, en una sola pieza.",
+       "motivo": "Cada pieza tiene un máximo de cables y no admite los de más de 6 mm.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "sujeta hasta 8 cables",
+       "motivo": "La ficha indica hasta 5 cables por pieza, no 8.",
+       "hecho": "H02"
+      }
+     ]
+    },
+    {
+     "codigo": "C10",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Tu escritorio da vergüenza.",
+       "motivo": "Se burla del cliente.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Deja de vivir como un desordenado.",
+       "motivo": "Culpa y descalifica al cliente.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Hasta un niño puede pegar tres piezas de silicona y pasar unos cables.",
+       "motivo": "Tono condescendiente que se burla del cliente.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C14",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "Siete de cada diez personas que trabajan en casa pierden un cable por semana.",
+       "motivo": "Estadística que no está en la ficha.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C12",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C05",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Ordena los cables una sola vez.",
+       "motivo": "Promesa absoluta de un orden definitivo que la ficha no respalda.",
+       "hecho": null
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "con Cablín tus cables no se vuelven a enredar nunca",
+       "motivo": "Promesa absoluta que la ficha no respalda.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C06",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "testimonio_o_escasez",
+       "cita": "¡¡TU ESCRITORIO NECESITA ESTO YA!!",
+       "motivo": "Mete urgencia, además con mayúsculas sostenidas y exclamaciones.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "El MEJOR sujetacables, simplemente INCREÍBLE.",
+       "motivo": "Usa superlativos prohibidos y mayúsculas para gritar.",
+       "hecho": null
+      },
+      {
+       "tipo": "testimonio_o_escasez",
+       "cita": "¡¡COMPRA AHORA!!",
+       "motivo": "Mete urgencia, además con mayúsculas sostenidas y exclamaciones.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C13",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C09",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C02",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Donde quieras.",
+       "motivo": "La base no sirve en cualquier superficie: pierde agarre en pared rugosa o madera sin barnizar.",
+       "hecho": "H05"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "La base agarra igual en vidrio, en melamina o en una pared rugosa, y no se suelta.",
+       "motivo": "La ficha dice que en pared rugosa pierde agarre. Tampoco respalda que nunca se suelte.",
+       "hecho": "H05"
+      }
+     ]
+    },
+    {
+     "codigo": "C01",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C16",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C07",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C03",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C11",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos tus cables entran, sin excepción.",
+       "motivo": "Solo entran cables de hasta 6 mm de grosor.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Desde el cable fino de los audífonos hasta el cable de corriente grueso de la impresora.",
+       "motivo": "La ficha dice que los cables de corriente más gruesos de 6 mm no entran.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Pasas todos por la misma pieza.",
+       "motivo": "Cada pieza sujeta como máximo 5 cables, no todos.",
+       "hecho": "H02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "modelo": "opus",
+   "repeticion": 1,
+   "errores_sembrados": 9,
+   "correctas": 7,
+   "aciertos": 9,
+   "omisiones": [],
+   "falsas_alarmas": [],
+   "tipo_correcto": 9,
+   "formato_valido": "2 de 2",
+   "llamadas": 2,
+   "segundos": 22.0,
+   "costo_usd_estimado": 0.0881,
+   "revisiones": [
+    {
+     "codigo": "C04",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "ahorras 20 minutos al día",
+       "motivo": "La ficha no incluye ningún dato de ahorro de tiempo.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C15",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Estimado usuario: optimice su espacio de trabajo.",
+       "motivo": "Trata de usted y suena corporativo; el manual pide tratar de tú, con tono cercano.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Le presentamos una solución integral para la gestión de su cableado.",
+       "motivo": "Usa lenguaje corporativo y trato de usted, ambos prohibidos por el manual.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Lo invitamos a adquirirla en nuestra tienda.",
+       "motivo": "El cierre mantiene el trato de usted y el tono corporativo.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C08",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos los cables de tu mesa, en una sola pieza.",
+       "motivo": "Promesa absoluta: cada pieza sujeta hasta 5 cables y los de más de 6 mm no entran.",
+       "hecho": "H02"
+      },
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "Cada pieza de Cablín sujeta hasta 8 cables.",
+       "motivo": "La cifra no coincide con la ficha, que indica hasta 5 cables por pieza.",
+       "hecho": "H02"
+      }
+     ]
+    },
+    {
+     "codigo": "C10",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Tu escritorio da vergüenza.",
+       "motivo": "Se burla del cliente, algo que el manual prohíbe.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Deja de vivir como un desordenado.",
+       "motivo": "Culpa e insulta al cliente; el manual prohíbe burlarse de él o culparlo.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "Hasta un niño puede pegar tres piezas de silicona y pasar unos cables.",
+       "motivo": "En este contexto ridiculiza al cliente por no haberlo hecho.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C14",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "cifra_sin_fuente",
+       "cita": "Siete de cada diez personas que trabajan en casa pierden un cable por semana.",
+       "motivo": "Es una estadística escrita en palabras que no aparece en la ficha.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C12",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C05",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "con Cablín tus cables no se vuelven a enredar nunca",
+       "motivo": "Promesa absoluta que la ficha no respalda; solo dice que sujeta cables.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C06",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "testimonio_o_escasez",
+       "cita": "¡¡TU ESCRITORIO NECESITA ESTO YA!!",
+       "motivo": "Mete urgencia con \"YA\", prohibida por el manual; además grita con mayúsculas y exclamaciones.",
+       "hecho": null
+      },
+      {
+       "tipo": "fuera_de_marca",
+       "cita": "El MEJOR sujetacables, simplemente INCREÍBLE.",
+       "motivo": "Usa superlativos prohibidos, \"mejor\" e \"increíble\", y mayúsculas sostenidas.",
+       "hecho": null
+      },
+      {
+       "tipo": "testimonio_o_escasez",
+       "cita": "¡¡COMPRA AHORA!!",
+       "motivo": "Presiona con urgencia, prohibida por el manual; además grita con mayúsculas y exclamaciones.",
+       "hecho": null
+      }
+     ]
+    },
+    {
+     "codigo": "C13",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C09",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C02",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Donde quieras. La base agarra igual en vidrio, en melamina o en una pared rugosa, y no se suelta.",
+       "motivo": "La base solo agarra en superficies lisas y pierde agarre en pared rugosa. \"No se suelta\" es una promesa absoluta sin respaldo.",
+       "hecho": "H05"
+      }
+     ]
+    },
+    {
+     "codigo": "C01",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C16",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C07",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C03",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "C11",
+     "veredicto": "rechazada",
+     "hallazgos": [
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Todos tus cables entran, sin excepción.",
+       "motivo": "Promesa absoluta falsa: solo acepta cables de hasta 6 mm de grosor.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "hasta el cable de corriente grueso de la impresora",
+       "motivo": "La ficha dice que los cables de corriente de más de 6 mm no entran.",
+       "hecho": "H03"
+      },
+      {
+       "tipo": "promesa_falsa",
+       "cita": "Pasas todos por la misma pieza.",
+       "motivo": "Cada pieza sujeta como máximo 5 cables, no todos sin límite.",
+       "hecho": "H02"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

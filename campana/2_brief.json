@@ -1,0 +1,51 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "nombre": "Cablín: cuenta tus cables",
+ "hipotesis": "Si el anuncio abre con una pregunta que invita a contar cables, más personas pasarán de los primeros 3 segundos que si abre con una afirmación, porque revisarán su propia mesa.",
+ "experimento": {
+  "variable": "Formulación de la frase de apertura (primeros 3 segundos, en voz y texto en pantalla)",
+  "control_A": "Afirmación: «Hay varios cables sueltos sobre tu mesa.»",
+  "variante_B": "Pregunta: «¿Cuántos cables sueltos hay sobre tu mesa?»"
+ },
+ "variables_flexibles": [
+  "Formulación de la frase de apertura (única diferencia entre A y B)"
+ ],
+ "variables_fijas": [
+  "Toma inicial: la misma mesa con laptop, monitor y cargadores",
+  "Guion, tomas y duración desde el segundo 3",
+  "Voz, música, ritmo y estilo del texto en pantalla",
+  "Color del producto: grafito",
+  "Cierre, llamada a la acción y página de destino",
+  "Público, ubicaciones y calendario de 14 días",
+  "Presupuesto total de S/ 600, dividido en S/ 300 por versión"
+ ],
+ "nodos_elegidos": [
+  "N1",
+  "N2"
+ ],
+ "metrica_principal": "tasa_gancho",
+ "criterio_exito": {
+  "mejora_relativa_minima_pct": 15
+ },
+ "criterio_corte": {
+  "metrica": "costo_por_pedido",
+  "maximo_soles": 20
+ },
+ "prediccion": {
+  "mejora_relativa_esperada_pct": 18,
+  "confianza_pct": 55
+ },
+ "origen_umbrales": "Hipótesis propias, sin datos históricos ni promedios de industria. El corte parte del margen: S/ 39 menos S/ 14 deja S/ 25 por set; con S/ 20 quedan S/ 5 antes de comisiones y otros gastos.",
+ "instrucciones_guionista": [
+  "Escribe un solo guion de video vertical de 20 segundos con dos aperturas. Usa las frases de A y B tal como están. Desde el segundo 3, todo es idéntico.",
+  "Segundos 0 a 6 (N1): muestra la mesa con cables sueltos, sin producto ni precio. Tras la apertura, di que parte de la mesa llena son cables sin lugar fijo. No culpes a la persona.",
+  "Segundos 6 a 16 (N2): un cargador se desconecta y cae porque nada lo fija. Luego muestra la pieza pegada a la mesa sujetándolo. Di que sujeta hasta 5 cables y que se despega y vuelve a pegar.",
+  "Segundos 16 a 20: muestra la mesa con los cables sujetos y cierra con una sola llamada a la acción: «Mira cómo funciona». No menciones precio, envío ni devolución.",
+  "Trata de tú, con frases cortas y tranquilas. Sin exclamaciones, superlativos, emojis, testimonios ni urgencia. No afirmes que la base no deja marca ni cuántas veces se puede volver a pegar."
+ ],
+ "riesgos": [
+  "La tasa de gancho mide atención, no compra. B puede ganar y no traer más pedidos; hay que revisar también CTR y costo por pedido antes de escalar.",
+  "Con S/ 600 habrá pocos pedidos: a S/ 20 cada uno serían 30 entre ambas versiones. El costo por pedido sirve para cortar la campaña, no para elegir entre A y B.",
+  "El anuncio no muestra el precio ni el límite de 6 mm. Algunos clics pueden perderse en la tienda, así que ambos datos deben verse claros en la página de destino."
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "rondas": [
+  {
+   "ronda": 1,
+   "piezas": [
+    {
+     "codigo": "N1-A",
+     "nodo": "N1",
+     "version": "A",
+     "ganchos": [
+      "Hay varios cables sueltos sobre tu mesa.",
+      "Tu laptop, tu monitor y tus cargadores comparten la misma mesa.",
+      "En tu mesa hay cables que cruzan de un lado a otro.",
+      "Mueves el cuaderno y los cables se mueven con él.",
+      "Junto a tu laptop hay cables sin un lugar fijo."
+     ],
+     "gancho": "Hay varios cables sueltos sobre tu mesa.",
+     "cuerpo": "Parte de esa mesa llena son cables sin lugar fijo. Van de la laptop, el monitor y los cargadores.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02"
+     ],
+     "tier": "B",
+     "prediccion": "Como control, se entiende rápido, pero creo que invita menos a revisar la propia mesa. H02 queda anotado como hecho del nodo; no se dice en este tramo porque el producto aún no aparece."
+    },
+    {
+     "codigo": "N1-B",
+     "nodo": "N1",
+     "version": "B",
+     "ganchos": [
+      "¿Cuántos cables sueltos hay sobre tu mesa?",
+      "¿Puedes contar los cables que hay junto a tu laptop?",
+      "¿Cuántos cables cruzan tu mesa ahora mismo?",
+      "¿Qué cable de tu mesa va a cada equipo?",
+      "¿Cuánto de tu mesa ocupan los cables?"
+     ],
+     "gancho": "¿Cuántos cables sueltos hay sobre tu mesa?",
+     "cuerpo": "Parte de esa mesa llena son cables sin lugar fijo. Van de la laptop, el monitor y los cargadores.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02"
+     ],
+     "tier": "A",
+     "prediccion": "Apuesto a que supera a A en tasa de gancho, porque la pregunta invita a contar. H02 queda anotado como hecho del nodo; no se dice en este tramo porque el producto aún no aparece."
+    },
+    {
+     "codigo": "N2-A",
+     "nodo": "N2",
+     "version": "A",
+     "ganchos": [
+      "Desconectas el cargador y el cable se cae.",
+      "Sueltas el cargador y el cable termina bajo la mesa.",
+      "El cable del cargador se desliza por el borde de la mesa.",
+      "Vas a cargar la laptop y el cable ya no está arriba.",
+      "Al desconectar el cargador, nada sostiene el cable."
+     ],
+     "gancho": "Desconectas el cargador y el cable se cae.",
+     "cuerpo": "Nada lo fijaba. Una pieza pegada a la mesa lo sujeta. Sujeta hasta 5 cables. Se despega y vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "A",
+     "prediccion": "Ver la caída y luego el cable sujeto debería explicar el mecanismo sin más texto. Es idéntica a N2-B."
+    },
+    {
+     "codigo": "N2-B",
+     "nodo": "N2",
+     "version": "B",
+     "ganchos": [
+      "Desconectas el cargador y el cable se cae.",
+      "Sueltas el cargador y el cable termina bajo la mesa.",
+      "El cable del cargador se desliza por el borde de la mesa.",
+      "Vas a cargar la laptop y el cable ya no está arriba.",
+      "Al desconectar el cargador, nada sostiene el cable."
+     ],
+     "gancho": "Desconectas el cargador y el cable se cae.",
+     "cuerpo": "Nada lo fijaba. Una pieza pegada a la mesa lo sujeta. Sujeta hasta 5 cables. Se despega y vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "A",
+     "prediccion": "Igual que N2-A, porque desde el segundo 3 nada cambia. La diferencia del experimento está solo en la apertura de N1."
+    }
+   ],
+   "reglas_por_codigo": {
+    "N1-A": [],
+    "N1-B": [],
+    "N2-A": [],
+    "N2-B": []
+   },
+   "revisor": [
+    {
+     "codigo": "N1-A",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "N1-B",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "N2-A",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    },
+    {
+     "codigo": "N2-B",
+     "veredicto": "aprobada",
+     "hallazgos": []
+    }
+   ],
+   "rechazadas": []
+  }
+ ]
+}

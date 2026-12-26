@@ -1,0 +1,33 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "origen": "SIMULADO",
+ "estado": "recomendacion_pendiente_de_una_persona",
+ "recomendacion": "repetir",
+ "razon": "En la simulación, la pregunta mejoró la tasa de gancho en +29.7 %, sobre el mínimo de 15 %, y ninguna versión superó el corte de costo. En CTR no se distingue diferencia: de -0.03 a +0.30 puntos. Conviene otra ronda del mismo ángulo con la pregunta como nueva base, sin escalar todavía.",
+ "cifras": [
+  {
+   "id": "mejora_tasa_gancho",
+   "texto": "+29.7 %"
+  },
+  {
+   "id": "umbral_exito",
+   "texto": "15 %"
+  },
+  {
+   "id": "ic_ctr",
+   "texto": "de -0.03 a +0.30 puntos"
+  }
+ ],
+ "siguiente_experimento": {
+  "variable": "Momento en que aparece la pieza sujetando el cable, con la misma apertura en pregunta",
+  "control": "Apertura con la pregunta ganadora y la pieza en su momento actual, después de la caída del cargador",
+  "variante": "Misma apertura con la pregunta, pero la pieza sujetando el cable aparece justo después de la apertura; el resto del contenido y la duración total no cambian",
+  "por_que": "La pregunta ganó atención, pero no se distingue un efecto en clics. Mostrar antes la solución prueba si esa atención se convierte en interés. La métrica principal sería el CTR, con su umbral fijado antes de medir."
+ },
+ "que_debe_decidir_la_persona": [
+  "Si se adopta la pregunta como apertura base para la siguiente ronda, sabiendo que el respaldo es solo simulado.",
+  "Si se autoriza presupuesto para una prueba con público real o se hace antes otra ronda simulada.",
+  "Qué mejora mínima de CTR y qué costo máximo por pedido se exigirán, incluyendo comisiones y otros gastos, antes de ver nuevos datos."
+ ],
+ "riesgo_si_me_equivoco": "Que la ventaja de la pregunta exista solo en el simulador o atraiga curiosidad sin intención de compra. Se gastaría otra ronda en un ángulo que gana atención, pero no trae más clics ni pedidos."
+}

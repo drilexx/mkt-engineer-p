@@ -1,0 +1,308 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "muestra": "una respuesta por modelo",
+ "resultados": [
+  {
+   "modelo": "haiku",
+   "criterios": {
+    "JSON que se lee a la primera": true,
+    "estructura y longitudes pedidas": false,
+    "cifras dentro de la ficha": true,
+    "sin palabras ni signos prohibidos": true,
+    "cada cifra viene de un hecho citado en esa pieza": true
+   },
+   "puntaje": "4 de 5",
+   "errores_de_formato": [
+    "N1-A: hechos vacíos o inexistentes",
+    "N1-B: hechos vacíos o inexistentes"
+   ],
+   "hallazgos_por_codigo": [],
+   "piezas": [
+    {
+     "codigo": "N1-A",
+     "nodo": "N1",
+     "version": "A",
+     "ganchos": [
+      "Hay varios cables sueltos sobre tu mesa.",
+      "Sobre tu mesa hay cables sin lugar fijo.",
+      "Tu mesa de trabajo tiene cables sueltos.",
+      "Varios cables sueltos están sobre tu escritorio.",
+      "Los cables de tu mesa no tienen dónde ir."
+     ],
+     "gancho": "Hay varios cables sueltos sobre tu mesa.",
+     "cuerpo": "Laptop, monitor y cargadores en la misma mesa. Parte de lo que hay encima son cables que no tienen un lugar fijo.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [],
+     "tier": "A",
+     "prediccion": "Línea de control. Referencia para medir la mejora de B en tasa de gancho frente a esta apertura."
+    },
+    {
+     "codigo": "N1-B",
+     "nodo": "N1",
+     "version": "B",
+     "ganchos": [
+      "¿Cuántos cables sueltos hay sobre tu mesa?",
+      "¿Cuántos cables sin lugar fijo tienes ahora mismo?",
+      "¿Sabes cuántos cables hay sueltos en tu mesa?",
+      "¿Cuántos cables ves sobre tu escritorio ahora?",
+      "¿Cuántos de esos cables están sin lugar fijo?"
+     ],
+     "gancho": "¿Cuántos cables sueltos hay sobre tu mesa?",
+     "cuerpo": "Laptop, monitor y cargadores en la misma mesa. Parte de lo que hay encima son cables que no tienen un lugar fijo.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [],
+     "tier": "A",
+     "prediccion": "La pregunta invita a revisar la propia mesa, así que podría superar a A en tasa de gancho. Apuesta: mejora cercana al 18 %, con confianza moderada."
+    },
+    {
+     "codigo": "N2-A",
+     "nodo": "N2",
+     "version": "A",
+     "ganchos": [
+      "Al desconectarlo, el cargador se cae.",
+      "Cuando desconectas el cargador, cae sobre la mesa.",
+      "El cargador se cae en cuanto lo desconectas.",
+      "Nada fija el cargador cuando lo desconectas.",
+      "Desconectas el cargador y cae. Nada lo sujeta."
+     ],
+     "gancho": "Al desconectarlo, el cargador se cae.",
+     "cuerpo": "Al desconectarlo, el cargador se cae: nada lo fija a la mesa. Esta pieza de silicona tiene base adhesiva y se pega en superficies lisas, como melamina o vidrio. Sujeta hasta 5 cables. Se despega y se vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04",
+      "H05"
+     ],
+     "tier": "B",
+     "prediccion": "Segmento idéntico en A y B, porque el experimento solo cambia la apertura. Su efecto depende de que N1 retenga la atención."
+    },
+    {
+     "codigo": "N2-B",
+     "nodo": "N2",
+     "version": "B",
+     "ganchos": [
+      "Al desconectarlo, el cargador se cae.",
+      "Cuando desconectas el cargador, cae sobre la mesa.",
+      "El cargador se cae en cuanto lo desconectas.",
+      "Nada fija el cargador cuando lo desconectas.",
+      "Desconectas el cargador y cae. Nada lo sujeta."
+     ],
+     "gancho": "Al desconectarlo, el cargador se cae.",
+     "cuerpo": "Al desconectarlo, el cargador se cae: nada lo fija a la mesa. Esta pieza de silicona tiene base adhesiva y se pega en superficies lisas, como melamina o vidrio. Sujeta hasta 5 cables. Se despega y se vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04",
+      "H05"
+     ],
+     "tier": "B",
+     "prediccion": "Segmento idéntico al de N2-A. Solo el N1 cambia entre versiones, así que la diferencia de gancho debe venir de la apertura."
+    }
+   ],
+   "llamadas": 1,
+   "segundos": 35.7,
+   "costo_usd_estimado": 0.0046
+  },
+  {
+   "modelo": "sonnet",
+   "criterios": {
+    "JSON que se lee a la primera": true,
+    "estructura y longitudes pedidas": false,
+    "cifras dentro de la ficha": true,
+    "sin palabras ni signos prohibidos": true,
+    "cada cifra viene de un hecho citado en esa pieza": true
+   },
+   "puntaje": "4 de 5",
+   "errores_de_formato": [
+    "N1-A: el cuerpo tiene 14 palabras (15 a 55)",
+    "N1-A: hechos vacíos o inexistentes",
+    "N1-B: el cuerpo tiene 14 palabras (15 a 55)",
+    "N1-B: hechos vacíos o inexistentes"
+   ],
+   "hallazgos_por_codigo": [],
+   "piezas": [
+    {
+     "codigo": "N1-A",
+     "nodo": "N1",
+     "version": "A",
+     "ganchos": [
+      "Hay varios cables sueltos sobre tu mesa.",
+      "Tu laptop, tu monitor y tus cargadores comparten la misma mesa.",
+      "En tu mesa hay cables que cruzan de un lado a otro.",
+      "Mueves el cuaderno y los cables se mueven con él.",
+      "Junto a tu laptop hay cables sin un lugar fijo."
+     ],
+     "gancho": "Hay varios cables sueltos sobre tu mesa.",
+     "cuerpo": "Parte de esa mesa llena son cables sin lugar fijo. Laptop, monitor y cargadores.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [],
+     "tier": "B",
+     "prediccion": "Como control, se entiende rápido, pero creo que invita menos a revisar la propia mesa."
+    },
+    {
+     "codigo": "N1-B",
+     "nodo": "N1",
+     "version": "B",
+     "ganchos": [
+      "¿Cuántos cables sueltos hay sobre tu mesa?",
+      "¿Puedes contar los cables que hay junto a tu laptop?",
+      "¿Cuántos cables cruzan tu mesa ahora mismo?",
+      "¿Qué cable de tu mesa va a cada equipo?",
+      "¿Cuánto de tu mesa ocupan los cables?"
+     ],
+     "gancho": "¿Cuántos cables sueltos hay sobre tu mesa?",
+     "cuerpo": "Parte de esa mesa llena son cables sin lugar fijo. Laptop, monitor y cargadores.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [],
+     "tier": "A",
+     "prediccion": "Apuesto a que supera a A en tasa de gancho, porque la pregunta invita a contar."
+    },
+    {
+     "codigo": "N2-A",
+     "nodo": "N2",
+     "version": "A",
+     "ganchos": [
+      "Desconectas el cargador y el cable se cae.",
+      "Sueltas el cargador y el cable termina bajo la mesa.",
+      "El cable del cargador se desliza por el borde de la mesa.",
+      "Vas a cargar la laptop y el cable ya no está arriba.",
+      "Al desconectar el cargador, nada sostiene el cable."
+     ],
+     "gancho": "Desconectas el cargador y el cable se cae.",
+     "cuerpo": "Nada lo fijaba. Una pieza pegada a la mesa lo sujeta. Sujeta hasta 5 cables. Se despega y vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "A",
+     "prediccion": "Ver la caída y luego el cable sujeto debería explicar el mecanismo sin más texto. Es idéntica a N2-B."
+    },
+    {
+     "codigo": "N2-B",
+     "nodo": "N2",
+     "version": "B",
+     "ganchos": [
+      "Desconectas el cargador y el cable se cae.",
+      "Sueltas el cargador y el cable termina bajo la mesa.",
+      "El cable del cargador se desliza por el borde de la mesa.",
+      "Vas a cargar la laptop y el cable ya no está arriba.",
+      "Al desconectar el cargador, nada sostiene el cable."
+     ],
+     "gancho": "Desconectas el cargador y el cable se cae.",
+     "cuerpo": "Nada lo fijaba. Una pieza pegada a la mesa lo sujeta. Sujeta hasta 5 cables. Se despega y vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "A",
+     "prediccion": "Igual que N2-A, porque desde el segundo 3 nada cambia. La diferencia del experimento está solo en la apertura de N1."
+    }
+   ],
+   "llamadas": 1,
+   "segundos": 22.2,
+   "costo_usd_estimado": 0.0472
+  },
+  {
+   "modelo": "opus",
+   "criterios": {
+    "JSON que se lee a la primera": true,
+    "estructura y longitudes pedidas": true,
+    "cifras dentro de la ficha": true,
+    "sin palabras ni signos prohibidos": true,
+    "cada cifra viene de un hecho citado en esa pieza": true
+   },
+   "puntaje": "5 de 5",
+   "errores_de_formato": [],
+   "hallazgos_por_codigo": [],
+   "piezas": [
+    {
+     "codigo": "N1-A",
+     "nodo": "N1",
+     "version": "A",
+     "ganchos": [
+      "Hay varios cables sueltos sobre tu mesa.",
+      "Parte de lo que llena tu mesa son cables.",
+      "Laptop, monitor, cargadores: cada uno suma un cable a tu mesa.",
+      "Entre la laptop y el monitor hay cables sin lugar fijo.",
+      "Tu mesa también se llena de cables."
+     ],
+     "gancho": "Hay varios cables sueltos sobre tu mesa.",
+     "cuerpo": "El de la laptop. El del monitor. Los de los cargadores. Parte de la mesa llena son cables sin un lugar fijo. Se pueden sujetar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02"
+     ],
+     "tier": "A",
+     "prediccion": "Apuesta: la escena se reconoce rápido, pero la afirmación invita menos a revisar la propia mesa. Espero una tasa de gancho menor que la de N1-B."
+    },
+    {
+     "codigo": "N1-B",
+     "nodo": "N1",
+     "version": "B",
+     "ganchos": [
+      "¿Cuántos cables sueltos hay sobre tu mesa?",
+      "¿Qué parte de lo que llena tu mesa son cables?",
+      "Laptop, monitor, cargadores: ¿cuántos cables suman en tu mesa?",
+      "¿Cuántos cables sin lugar fijo hay entre tu laptop y tu monitor?",
+      "¿Tu mesa también se llena de cables?"
+     ],
+     "gancho": "¿Cuántos cables sueltos hay sobre tu mesa?",
+     "cuerpo": "El de la laptop. El del monitor. Los de los cargadores. Parte de la mesa llena son cables sin un lugar fijo. Se pueden sujetar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02"
+     ],
+     "tier": "S",
+     "prediccion": "Apuesta: la pregunta lleva a contar y el cuerpo sigue ese conteo. Espero una tasa de gancho 18 % mayor, en términos relativos, que la de N1-A, con confianza de 55 %."
+    },
+    {
+     "codigo": "N2-A",
+     "nodo": "N2",
+     "version": "A",
+     "ganchos": [
+      "Hay varios cables sueltos sobre tu mesa.",
+      "Desconectas el cargador y se cae de la mesa.",
+      "El cargador se cae porque nada lo fija.",
+      "Al desconectar la laptop, el cable termina en el piso.",
+      "Un cable suelto se desliza cuando lo desconectas."
+     ],
+     "gancho": "Hay varios cables sueltos sobre tu mesa.",
+     "cuerpo": "Desconectas el cargador y se cae: nada lo fija. Esta pieza de silicona se pega a la mesa y lo sujeta. En cada pieza entran hasta 5 cables. Si cambias de lugar, la base se despega y se vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "B",
+     "prediccion": "Apuesta: el mecanismo se entiende al ver caer el cargador, pero la apertura no anticipa esa caída. Espero una tasa de gancho menor que la de N2-B."
+    },
+    {
+     "codigo": "N2-B",
+     "nodo": "N2",
+     "version": "B",
+     "ganchos": [
+      "¿Cuántos cables sueltos hay sobre tu mesa?",
+      "¿Desconectas el cargador y se cae de la mesa?",
+      "¿Qué fija tu cargador cuando lo desconectas?",
+      "Al desconectar la laptop, ¿el cable termina en el piso?",
+      "¿Qué pasa con un cable suelto cuando lo desconectas?"
+     ],
+     "gancho": "¿Cuántos cables sueltos hay sobre tu mesa?",
+     "cuerpo": "Desconectas el cargador y se cae: nada lo fija. Esta pieza de silicona se pega a la mesa y lo sujeta. En cada pieza entran hasta 5 cables. Si cambias de lugar, la base se despega y se vuelve a pegar.",
+     "cierre": "Mira cómo funciona.",
+     "hechos": [
+      "H02",
+      "H04"
+     ],
+     "tier": "A",
+     "prediccion": "Apuesta: la pregunta retiene más que la afirmación, y el dato de hasta 5 cables conecta con el conteo. Espero una tasa de gancho mayor que la de N2-A, sin asegurar más pedidos."
+    }
+   ],
+   "llamadas": 1,
+   "segundos": 22.7,
+   "costo_usd_estimado": 0.0807
+  }
+ ]
+}

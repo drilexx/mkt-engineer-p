@@ -1,0 +1,195 @@
+{
+ "tope": 30,
+ "llamadas": [
+  {
+   "n": 1,
+   "etiqueta": "c1_estratega",
+   "modelo": "claude-opus-5-6",
+   "estado": "falla",
+   "segundos": null,
+   "costo_usd_estimado": null,
+   "error": "Failed to authenticate. API Error: 403 The security token included in the request is invalid.",
+   "nota": "Ocurrió antes de que el programa guardara tiempo y costo de las fallas. Tardó más de 120 segundos; el valor exacto se perdió."
+  },
+  {
+   "n": 2,
+   "etiqueta": "c1_estratega",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 11.8,
+   "costo_usd_estimado": 0.038335999999999995
+  },
+  {
+   "n": 3,
+   "etiqueta": "c2_director_brief",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 24.9,
+   "costo_usd_estimado": 0.074176
+  },
+  {
+   "n": 4,
+   "etiqueta": "c3_guionista",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 22.2,
+   "costo_usd_estimado": 0.047174
+  },
+  {
+   "n": 5,
+   "etiqueta": "c3_guionista_reintento1",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 187.4,
+   "costo_usd_estimado": 0.017511799999999998,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 6,
+   "etiqueta": "c3_guionista_reintento1",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 15.7,
+   "costo_usd_estimado": 0.0218775
+  },
+  {
+   "n": 7,
+   "etiqueta": "c4_revisor_ronda1",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 6.2,
+   "costo_usd_estimado": 0.0008209000000000001
+  },
+  {
+   "n": 8,
+   "etiqueta": "c6_analista",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 12.5,
+   "costo_usd_estimado": 0.058912
+  },
+  {
+   "n": 9,
+   "etiqueta": "c7_director_decision",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 10.1,
+   "costo_usd_estimado": 0.059952000000000005
+  },
+  {
+   "n": 10,
+   "etiqueta": "r_haiku_rep1_lote1",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 19.5,
+   "costo_usd_estimado": 0.0025384599999999998
+  },
+  {
+   "n": 11,
+   "etiqueta": "r_haiku_rep1_lote2",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 13.5,
+   "costo_usd_estimado": 0.00182306
+  },
+  {
+   "n": 12,
+   "etiqueta": "r_sonnet_rep1_lote1",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 18.0,
+   "costo_usd_estimado": 0.036784
+  },
+  {
+   "n": 13,
+   "etiqueta": "r_sonnet_rep1_lote2",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 14.6,
+   "costo_usd_estimado": 0.0274116
+  },
+  {
+   "n": 14,
+   "etiqueta": "r_opus_rep1_lote1",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 14.9,
+   "costo_usd_estimado": 0.05870800000000001
+  },
+  {
+   "n": 15,
+   "etiqueta": "r_opus_rep1_lote2",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 7.1,
+   "costo_usd_estimado": 0.029423200000000004
+  },
+  {
+   "n": 16,
+   "etiqueta": "r_haiku_rep2_lote1",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 17.8,
+   "costo_usd_estimado": 0.00202599
+  },
+  {
+   "n": 17,
+   "etiqueta": "r_haiku_rep2_lote2",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 189.8,
+   "costo_usd_estimado": 3.087e-05,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 18,
+   "etiqueta": "r_haiku_rep2_lote2",
+   "modelo": "claude-haiku-5-5",
+   "estado": "falla",
+   "segundos": 190.4,
+   "costo_usd_estimado": 3.187e-05,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 19,
+   "etiqueta": "r_haiku_rep2_lote2",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 12.9,
+   "costo_usd_estimado": 0.00123987
+  },
+  {
+   "n": 20,
+   "etiqueta": "r_sonnet_rep2_lote1",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "ok",
+   "segundos": 15.9,
+   "costo_usd_estimado": 0.0243739
+  },
+  {
+   "n": 21,
+   "etiqueta": "r_sonnet_rep2_lote2",
+   "modelo": "claude-sonnet-5-6",
+   "estado": "falla",
+   "segundos": 189.8,
+   "costo_usd_estimado": 0.0003477,
+   "error": "API Error: Response stalled mid-stream. The response above may be incomplete."
+  },
+  {
+   "n": 22,
+   "etiqueta": "g_haiku",
+   "modelo": "claude-haiku-5-5",
+   "estado": "ok",
+   "segundos": 35.7,
+   "costo_usd_estimado": 0.0045837
+  },
+  {
+   "n": 23,
+   "etiqueta": "g_opus",
+   "modelo": "claude-opus-5-6",
+   "estado": "ok",
+   "segundos": 22.7,
+   "costo_usd_estimado": 0.080688
+  }
+ ]
+}

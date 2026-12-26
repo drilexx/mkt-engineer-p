@@ -1,0 +1,26 @@
+{
+  "aviso": "FICTICIO. Marca, producto, precios y costos inventados para este ejercicio.",
+  "marca": "Cablín",
+  "producto": "Set de sujetacables de silicona para escritorio",
+  "publico": "Personas que trabajan o estudian desde casa en Lima, con laptop, monitor y cargadores en la misma mesa",
+  "hechos_publicables": [
+    {"id": "H01", "hecho": "El set trae 3 piezas."},
+    {"id": "H02", "hecho": "Cada pieza sujeta hasta 5 cables."},
+    {"id": "H03", "hecho": "Acepta cables de hasta 6 mm de grosor. Los cables de corriente más gruesos no entran."},
+    {"id": "H04", "hecho": "Es de silicona y tiene una base adhesiva que se puede despegar y volver a pegar."},
+    {"id": "H05", "hecho": "La base agarra en superficies lisas: vidrio, melamina, metal, madera barnizada. En pared rugosa o madera sin barnizar pierde agarre."},
+    {"id": "H06", "hecho": "Cada pieza mide 8 cm de largo."},
+    {"id": "H07", "hecho": "El set cuesta S/ 39."},
+    {"id": "H08", "hecho": "El envío en Lima cuesta S/ 10 y llega en un máximo de 3 días hábiles."},
+    {"id": "H09", "hecho": "Se puede cambiar o devolver dentro de 15 días."},
+    {"id": "H10", "hecho": "Se instala sin herramientas y sin perforar."},
+    {"id": "H11", "hecho": "Hay dos colores: grafito y arena."}
+  ],
+  "manual_de_marca": {
+    "tono": "Claro, tranquilo y cercano. Trata de tú. Frases cortas.",
+    "si": ["Mostrar la escena de la mesa", "Explicar cómo funciona", "Decir la limitación cuando importa"],
+    "no": ["Gritar: mayúsculas sostenidas o signos de exclamación", "Superlativos: el mejor, increíble, revolucionario, perfecto", "Burlarse del cliente o culparlo", "Trato de usted o lenguaje corporativo", "Emojis", "Más de una llamada a la acción", "Testimonios", "Escasez o urgencia"]
+  },
+  "campana": {"presupuesto_soles": 600, "ventana_dias": 14, "canal": "Anuncios en redes con enlace a la tienda"},
+  "datos_internos": {"costo_unitario_soles": 14, "nota": "No publicable. Solo lo usa el cálculo de métricas. El envío lo paga el cliente al costo."}
+}

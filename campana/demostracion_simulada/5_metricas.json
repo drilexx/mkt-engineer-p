@@ -1,0 +1,229 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "origen": "SIMULADO",
+ "semilla": 20261226,
+ "metricas": [
+  {
+   "id": "impresiones_A",
+   "que_es": "impresiones, versión A",
+   "valor": 37280,
+   "texto": "37,280"
+  },
+  {
+   "id": "clics_A",
+   "que_es": "clics, versión A",
+   "valor": 484,
+   "texto": "484"
+  },
+  {
+   "id": "pedidos_A",
+   "que_es": "pedidos, versión A",
+   "valor": 22,
+   "texto": "22"
+  },
+  {
+   "id": "tasa_gancho_A",
+   "que_es": "Tasa de gancho (vistas de 3 s / impresiones), versión A",
+   "valor": 0.29581545064377684,
+   "texto": "29.58 %"
+  },
+  {
+   "id": "ctr_A",
+   "que_es": "CTR (clics / impresiones), versión A",
+   "valor": 0.012982832618025752,
+   "texto": "1.30 %"
+  },
+  {
+   "id": "tasa_pedido_A",
+   "que_es": "Tasa de pedido (pedidos / clics), versión A",
+   "valor": 0.045454545454545456,
+   "texto": "4.55 %"
+  },
+  {
+   "id": "costo_por_pedido_A",
+   "que_es": "gasto / pedidos, versión A",
+   "valor": 13.63638181818182,
+   "texto": "S/ 13.64"
+  },
+  {
+   "id": "impresiones_B",
+   "que_es": "impresiones, versión B",
+   "valor": 37021,
+   "texto": "37,021"
+  },
+  {
+   "id": "clics_B",
+   "que_es": "clics, versión B",
+   "valor": 531,
+   "texto": "531"
+  },
+  {
+   "id": "pedidos_B",
+   "que_es": "pedidos, versión B",
+   "valor": 24,
+   "texto": "24"
+  },
+  {
+   "id": "tasa_gancho_B",
+   "que_es": "Tasa de gancho (vistas de 3 s / impresiones), versión B",
+   "valor": 0.3837821776829367,
+   "texto": "38.38 %"
+  },
+  {
+   "id": "ctr_B",
+   "que_es": "CTR (clics / impresiones), versión B",
+   "valor": 0.014343210610194215,
+   "texto": "1.43 %"
+  },
+  {
+   "id": "tasa_pedido_B",
+   "que_es": "Tasa de pedido (pedidos / clics), versión B",
+   "valor": 0.04519774011299435,
+   "texto": "4.52 %"
+  },
+  {
+   "id": "costo_por_pedido_B",
+   "que_es": "gasto / pedidos, versión B",
+   "valor": 12.500016666666667,
+   "texto": "S/ 12.50"
+  },
+  {
+   "id": "impresiones_T",
+   "que_es": "impresiones, total",
+   "valor": 74301,
+   "texto": "74,301"
+  },
+  {
+   "id": "clics_T",
+   "que_es": "clics, total",
+   "valor": 1015,
+   "texto": "1,015"
+  },
+  {
+   "id": "pedidos_T",
+   "que_es": "pedidos, total",
+   "valor": 46,
+   "texto": "46"
+  },
+  {
+   "id": "tasa_gancho_T",
+   "que_es": "Tasa de gancho (vistas de 3 s / impresiones), total",
+   "valor": 0.33964549602293376,
+   "texto": "33.96 %"
+  },
+  {
+   "id": "ctr_T",
+   "que_es": "CTR (clics / impresiones), total",
+   "valor": 0.013660650596896407,
+   "texto": "1.37 %"
+  },
+  {
+   "id": "tasa_pedido_T",
+   "que_es": "Tasa de pedido (pedidos / clics), total",
+   "valor": 0.04532019704433497,
+   "texto": "4.53 %"
+  },
+  {
+   "id": "costo_por_pedido_T",
+   "que_es": "gasto / pedidos, total",
+   "valor": 13.043495652173913,
+   "texto": "S/ 13.04"
+  },
+  {
+   "id": "gasto_T",
+   "que_es": "gasto total",
+   "valor": 600.0008,
+   "texto": "S/ 600.00"
+  },
+  {
+   "id": "ventas_T",
+   "que_es": "ventas simuladas",
+   "valor": 1794.0,
+   "texto": "S/ 1,794.00"
+  },
+  {
+   "id": "roas_T",
+   "que_es": "ventas / gasto",
+   "valor": 2.989996013338649,
+   "texto": "2.99"
+  },
+  {
+   "id": "margen_unitario",
+   "que_es": "precio - costo unitario, antes de anuncios",
+   "valor": 25.0,
+   "texto": "S/ 25.00"
+  },
+  {
+   "id": "resultado_T",
+   "que_es": "margen de los pedidos - gasto en anuncios",
+   "valor": 549.9992,
+   "texto": "S/ 550.00"
+  },
+  {
+   "id": "mejora_tasa_gancho",
+   "que_es": "Tasa de gancho (vistas de 3 s / impresiones): B frente a A, en % relativo",
+   "valor": 29.737029234855633,
+   "texto": "+29.7 %"
+  },
+  {
+   "id": "ic_tasa_gancho",
+   "que_es": "Tasa de gancho (vistas de 3 s / impresiones): diferencia B - A, intervalo de 95 % en puntos porcentuales",
+   "valor": [
+    0.08118394682723722,
+    0.09474950725108251
+   ],
+   "texto": "de +8.12 a +9.47 puntos"
+  },
+  {
+   "id": "mejora_ctr",
+   "que_es": "CTR (clics / impresiones): B frente a A, en % relativo",
+   "valor": 10.478283377694277,
+   "texto": "+10.5 %"
+  },
+  {
+   "id": "ic_ctr",
+   "que_es": "CTR (clics / impresiones): diferencia B - A, intervalo de 95 % en puntos porcentuales",
+   "valor": [
+    -0.0003092015529870822,
+    0.0030299575373240084
+   ],
+   "texto": "de -0.03 a +0.30 puntos"
+  },
+  {
+   "id": "mejora_tasa_pedido",
+   "que_es": "Tasa de pedido (pedidos / clics): B frente a A, en % relativo",
+   "valor": -0.5649717514124325,
+   "texto": "-0.6 %"
+  },
+  {
+   "id": "ic_tasa_pedido",
+   "que_es": "Tasa de pedido (pedidos / clics): diferencia B - A, intervalo de 95 % en puntos porcentuales",
+   "valor": [
+    -0.025880874349800714,
+    0.025367263666698503
+   ],
+   "texto": "de -2.59 a +2.54 puntos"
+  },
+  {
+   "id": "umbral_exito",
+   "que_es": "mejora relativa mínima fijada en el brief",
+   "valor": 15,
+   "texto": "15 %"
+  },
+  {
+   "id": "umbral_corte",
+   "que_es": "costo por pedido máximo fijado en el brief",
+   "valor": 20,
+   "texto": "S/ 20.00"
+  }
+ ],
+ "controles": {
+  "metrica": "tasa_gancho",
+  "veredicto_por_codigo": "confirmada",
+  "supera_costo_maximo": {
+   "A": false,
+   "B": false,
+   "T": false
+  }
+ }
+}

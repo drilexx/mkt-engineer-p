@@ -1,0 +1,91 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "origen": "SIMULADO",
+ "resumen": "En datos simulados, la pregunta superó a la afirmación en tasa de gancho y cumplió el criterio del brief. No se distingue diferencia en clics ni en pedidos. Al salir de un simulador, no prueba nada sobre clientes reales ni sobre la calidad de las piezas.",
+ "lecturas": [
+  {
+   "afirmacion": "En la simulación, la tasa de gancho fue 38.38 % en B y 29.58 % en A: una mejora relativa de +29.7 %, por encima del mínimo de 15 % fijado antes de medir.",
+   "cifras": [
+    {
+     "id": "tasa_gancho_B",
+     "texto": "38.38 %"
+    },
+    {
+     "id": "tasa_gancho_A",
+     "texto": "29.58 %"
+    },
+    {
+     "id": "mejora_tasa_gancho",
+     "texto": "+29.7 %"
+    },
+    {
+     "id": "umbral_exito",
+     "texto": "15 %"
+    }
+   ]
+  },
+  {
+   "afirmacion": "El intervalo de la diferencia en tasa de gancho va de +8.12 a +9.47 puntos y no incluye el cero: el resultado simulado distingue entre A y B.",
+   "cifras": [
+    {
+     "id": "ic_tasa_gancho",
+     "texto": "de +8.12 a +9.47 puntos"
+    }
+   ]
+  },
+  {
+   "afirmacion": "El CTR de B aparece mayor, con +10.5 % relativo, pero su intervalo va de -0.03 a +0.30 puntos e incluye el cero: no distingue entre A y B.",
+   "cifras": [
+    {
+     "id": "mejora_ctr",
+     "texto": "+10.5 %"
+    },
+    {
+     "id": "ic_ctr",
+     "texto": "de -0.03 a +0.30 puntos"
+    }
+   ]
+  },
+  {
+   "afirmacion": "La tasa de pedido tampoco distingue entre versiones: el intervalo va de -2.59 a +2.54 puntos. Ganar atención no mostró traer más pedidos por clic.",
+   "cifras": [
+    {
+     "id": "ic_tasa_pedido",
+     "texto": "de -2.59 a +2.54 puntos"
+    }
+   ]
+  },
+  {
+   "afirmacion": "El costo por pedido simulado fue S/ 13.64 en A y S/ 12.50 en B, ambos bajo el corte de S/ 20.00. No se activa el corte, pero esto no sirve para elegir versión.",
+   "cifras": [
+    {
+     "id": "costo_por_pedido_A",
+     "texto": "S/ 13.64"
+    },
+    {
+     "id": "costo_por_pedido_B",
+     "texto": "S/ 12.50"
+    },
+    {
+     "id": "umbral_corte",
+     "texto": "S/ 20.00"
+    }
+   ]
+  }
+ ],
+ "veredicto": "confirmada",
+ "lista_de_control": {
+  "misma_ventana": true,
+  "respondi_todo": true,
+  "sin_umbrales_inventados": true,
+  "tasas_posibles": true
+ },
+ "que_falta": [
+  "Datos de una campaña real: el simulador no prueba cómo responderían clientes reales.",
+  "Evidencia de que las personas revisaron su propia mesa: la tasa de gancho no mide ese motivo.",
+  "Intervalo de la diferencia en costo por pedido entre versiones.",
+  "Retención después de la apertura, para saber si la atención ganada se mantiene.",
+  "Comisiones y otros gastos por pedido, para conocer el resultado final."
+ ],
+ "coincide_con_codigo": true
+}

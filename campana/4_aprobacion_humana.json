@@ -1,0 +1,14 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "estado": "pendiente_de_aprobacion",
+ "publicado": false,
+ "aprobado_por": null,
+ "piezas_listas": [
+  "N1-A",
+  "N1-B",
+  "N2-A",
+  "N2-B"
+ ],
+ "piezas_retenidas": [],
+ "nota": "Nadie aprobó esta campaña y nada se publicó. Lo que sigue es una demostración con datos simulados."
+}

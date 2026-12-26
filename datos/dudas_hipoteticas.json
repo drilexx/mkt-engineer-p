@@ -1,0 +1,11 @@
+{
+  "aviso": "FICTICIO. Son dudas supuestas para el ejercicio, no comentarios de clientes reales ni testimonios.",
+  "dudas": [
+    {"id": "D1", "duda": "No sé si la base deja marca o si se despega sola."},
+    {"id": "D2", "duda": "Mis cables son de grosores distintos, quizá no entran."},
+    {"id": "D3", "duda": "Con una liga o un clip hago lo mismo y no gasto."},
+    {"id": "D4", "duda": "No me había fijado en los cables: solo siento que la mesa está llena."},
+    {"id": "D5", "duda": "Cuando desconecto la laptop, el cargador se cae detrás de la mesa."},
+    {"id": "D6", "duda": "Alquilo y no puedo perforar."}
+  ]
+}

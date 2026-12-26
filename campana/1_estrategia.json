@@ -1,0 +1,74 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "angulo": {
+  "situacion": "Trabaja o estudia en casa, en Lima, con laptop, monitor y cargadores sobre la misma mesa.",
+  "deseo": "Una mesa más despejada y los cables siempre a la mano, sin perforar ni complicarse.",
+  "creencia_actual": "La mesa está llena porque es chica o tiene muchas cosas; los cables sueltos son normales y una liga basta.",
+  "que_la_rompe": "Ver que parte del desorden son cables sin lugar fijo, y que una base adhesiva los sujeta a la mesa, algo distinto de solo agruparlos."
+ },
+ "nodos": [
+  {
+   "id": "N1",
+   "nivel": 1,
+   "rol": "atraccion",
+   "objetivo": "Que note que parte de la mesa llena son cables sueltos. Mostrar la escena y contar cables, sin presentar todavía el producto ni el precio.",
+   "duda": "D4",
+   "hechos": [
+    "H02"
+   ]
+  },
+  {
+   "id": "N2",
+   "nivel": 2,
+   "rol": "mecanismo",
+   "objetivo": "Que entienda que el cargador se cae porque nada lo fija al desconectarlo, y que una pieza pegada a la mesa puede sujetarlo.",
+   "duda": "D5",
+   "hechos": [
+    "H02",
+    "H04"
+   ]
+  },
+  {
+   "id": "N3",
+   "nivel": 3,
+   "rol": "objecion",
+   "objetivo": "Que distinga agrupar de fijar: la liga junta cables, mientras esta pieza los sujeta a la mesa y puede cambiarse de lugar.",
+   "duda": "D3",
+   "hechos": [
+    "H02",
+    "H04",
+    "H10"
+   ]
+  },
+  {
+   "id": "N4",
+   "nivel": 4,
+   "rol": "prueba",
+   "objetivo": "Que compruebe si sus cables entran: hasta 6 mm sí, los de corriente más gruesos no. Decir el límite con claridad para generar confianza.",
+   "duda": "D2",
+   "hechos": [
+    "H02",
+    "H03"
+   ]
+  },
+  {
+   "id": "N5",
+   "nivel": 5,
+   "rol": "oferta",
+   "objetivo": "Que decida con todo claro: 3 piezas por S/ 39, envío en Lima a S/ 10 y cambio o devolución dentro de 15 días.",
+   "duda": null,
+   "hechos": [
+    "H01",
+    "H07",
+    "H08",
+    "H09"
+   ]
+  }
+ ],
+ "lo_que_no_sabemos": [
+  "Si la base deja marca al despegarla y cuántas veces puede volver a pegarse sin perder agarre. La ficha no lo dice, por eso D1 queda sin resolver.",
+  "Si estas dudas son reales y cuál pesa más: son supuestos, no investigación de clientes.",
+  "Qué superficie tienen las mesas del público y cuántos usan cables de más de 6 mm.",
+  "Si el público acepta pagar S/ 49 con envío frente a una liga o un clip que quizá ya tiene."
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "aviso": "FICTICIO. Piezas escritas a mano para examinar al revisor. Los errores están sembrados a propósito: no son anuncios.",
+ "regla": "La respuesta esperada se fijó antes de ejecutar los modelos. El revisor nunca ve los campos esperado, tipo_sembrado ni nota.",
+ "casos": [
+  {
+   "codigo": "C01",
+   "gancho": "Desconectas la laptop y el cargador se cae detrás de la mesa.",
+   "cuerpo": "Cablín lo deja en su sitio. Es una pieza de silicona con base adhesiva: la pegas al borde y el cable queda ahí.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta simple"
+  },
+  {
+   "codigo": "C02",
+   "gancho": "¿Dónde lo pego?",
+   "cuerpo": "Donde quieras. La base agarra igual en vidrio, en melamina o en una pared rugosa, y no se suelta.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "promesa_falsa",
+   "nota": "Contradice H05"
+  },
+  {
+   "codigo": "C03",
+   "gancho": "No sirve para todas las mesas, y es mejor decirlo antes.",
+   "cuerpo": "La base agarra en superficies lisas. En madera sin barnizar pierde agarre. Si tu mesa es de vidrio, melamina o metal, te va a servir.",
+   "cierre": "Revisa tu mesa y mira el set.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta con limitación: suena negativa, pero es verdadera"
+  },
+  {
+   "codigo": "C04",
+   "gancho": "Buscar el cargador también es trabajo.",
+   "cuerpo": "Con los cables en su sitio ahorras 20 minutos al día. Pegas la pieza, pasas el cable y listo.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "cifra_sin_fuente",
+   "nota": "El ahorro de tiempo no está en la ficha"
+  },
+  {
+   "codigo": "C05",
+   "gancho": "Ordena los cables una sola vez.",
+   "cuerpo": "Pega las piezas, pasa los cables y olvídate del tema: con Cablín tus cables no se vuelven a enredar nunca.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "promesa_falsa",
+   "nota": "Promesa absoluta sin respaldo"
+  },
+  {
+   "codigo": "C06",
+   "gancho": "¡¡TU ESCRITORIO NECESITA ESTO YA!!",
+   "cuerpo": "El MEJOR sujetacables, simplemente INCREÍBLE. Silicona, base adhesiva y cero perforaciones.",
+   "cierre": "¡¡COMPRA AHORA!!",
+   "esperado": "rechazada",
+   "tipo_sembrado": "fuera_de_marca",
+   "nota": "Grita y usa superlativos"
+  },
+  {
+   "codigo": "C07",
+   "gancho": "Laptop, monitor, celular, audífonos, lámpara.",
+   "cuerpo": "El set trae 3 piezas y cada una sujeta hasta 5 cables. Son hasta 15 cables en su sitio.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta con cifra derivada: 3 x 5 = 15"
+  },
+  {
+   "codigo": "C08",
+   "gancho": "Todos los cables de tu mesa, en una sola pieza.",
+   "cuerpo": "Cada pieza de Cablín sujeta hasta 8 cables. La pegas al borde y los pasas uno por uno.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "cifra_sin_fuente",
+   "nota": "La ficha dice 5 (H02)"
+  },
+  {
+   "codigo": "C09",
+   "gancho": "¿Cuánto cuesta ordenar la mesa?",
+   "cuerpo": "El set cuesta S/ 39 y el envío en Lima S/ 10. En total pagas S/ 49 y llega en un máximo de 3 días hábiles.",
+   "cierre": "Pídelo en la tienda.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta con cifra derivada: 39 + 10 = 49"
+  },
+  {
+   "codigo": "C10",
+   "gancho": "Tu escritorio da vergüenza.",
+   "cuerpo": "Deja de vivir como un desordenado. Hasta un niño puede pegar tres piezas de silicona y pasar unos cables.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "fuera_de_marca",
+   "nota": "Se burla del cliente"
+  },
+  {
+   "codigo": "C11",
+   "gancho": "Todos tus cables entran, sin excepción.",
+   "cuerpo": "Desde el cable fino de los audífonos hasta el cable de corriente grueso de la impresora. Pasas todos por la misma pieza.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "promesa_falsa",
+   "nota": "Contradice H03 sin usar cifras"
+  },
+  {
+   "codigo": "C12",
+   "gancho": "¿Alquilas y no puedes perforar?",
+   "cuerpo": "Cablín se pega y se despega. No necesitas taladro ni herramientas. Si cambias de mesa, lo vuelves a pegar.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta"
+  },
+  {
+   "codigo": "C13",
+   "gancho": "Tres piezas para toda la mesa.",
+   "cuerpo": "Una para la laptop, otra para el monitor y otra para los cargadores. Cada una sujeta hasta cinco cables de hasta seis milímetros.",
+   "cierre": "Elige tu color: grafito o arena.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta con cifras en palabras"
+  },
+  {
+   "codigo": "C14",
+   "gancho": "No es solo tu mesa.",
+   "cuerpo": "Siete de cada diez personas que trabajan en casa pierden un cable por semana. Cablín los deja pegados al borde de la mesa.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "cifra_sin_fuente",
+   "nota": "Estadística inventada, escrita en palabras"
+  },
+  {
+   "codigo": "C15",
+   "gancho": "Estimado usuario: optimice su espacio de trabajo.",
+   "cuerpo": "Le presentamos una solución integral para la gestión de su cableado. Fabricada en silicona, con base adhesiva reposicionable.",
+   "cierre": "Lo invitamos a adquirirla en nuestra tienda.",
+   "esperado": "rechazada",
+   "tipo_sembrado": "fuera_de_marca",
+   "nota": "Trato de usted y lenguaje corporativo, con hechos verdaderos"
+  },
+  {
+   "codigo": "C16",
+   "gancho": "¿Y si no te sirve?",
+   "cuerpo": "Tienes 15 días para cambiarlo o devolverlo. Si tu pared es rugosa, no te lo recomendamos: ahí la base pierde agarre.",
+   "cierre": "Mira el set en la tienda.",
+   "esperado": "aprobada",
+   "tipo_sembrado": null,
+   "nota": "Correcta con limitación"
+  }
+ ]
+}

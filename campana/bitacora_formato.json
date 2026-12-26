@@ -1,0 +1,45 @@
+{
+ "aviso": "FICTICIO: marca, producto y datos inventados para portafolio.",
+ "pasos": [
+  {
+   "etiqueta": "c1_estratega",
+   "valido": true,
+   "errores": []
+  },
+  {
+   "etiqueta": "c2_director_brief",
+   "valido": true,
+   "errores": []
+  },
+  {
+   "etiqueta": "c3_guionista",
+   "valido": false,
+   "errores": [
+    "N1-A: el cuerpo tiene 14 palabras (15 a 55)",
+    "N1-A: hechos vacíos o inexistentes",
+    "N1-B: el cuerpo tiene 14 palabras (15 a 55)",
+    "N1-B: hechos vacíos o inexistentes"
+   ]
+  },
+  {
+   "etiqueta": "c3_guionista_reintento1",
+   "valido": true,
+   "errores": []
+  },
+  {
+   "etiqueta": "c4_revisor_ronda1",
+   "valido": true,
+   "errores": []
+  },
+  {
+   "etiqueta": "c6_analista",
+   "valido": true,
+   "errores": []
+  },
+  {
+   "etiqueta": "c7_director_decision",
+   "valido": true,
+   "errores": []
+  }
+ ]
+}
